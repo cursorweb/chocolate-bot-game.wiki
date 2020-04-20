@@ -1,0 +1,2 @@
+# Baking
+When you use `--bake` you create x amount of [cookies](https://github.com/cursorweb/chocolate-bot-game/wiki/Cookies) where s is your cookies per bake, you also have a slim chance to unconsciously bake a cake and create 2x more cookies in addition to the ones from that bake. Also if you have any number divisible by 50 evenly, bake a cake will turn into use to much sugar and you will make a [sugar lump](https://github.com/cursorweb/chocolate-bot-game/wiki/Sugar-lumps) instead.
