@@ -1,1 +1,1 @@
-Written in node.js with discord.js!
+Node.js + Discord.js
