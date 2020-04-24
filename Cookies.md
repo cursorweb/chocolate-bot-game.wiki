@@ -4,5 +4,6 @@ Cookies are the lifeline of any baker in the chocolate game. When you start out 
 Real professionals and grinders often spend massive amounts of cookies.
 
 ## Usage
-`--shop` This is the cookie market for getting better equipment for your bakery. 
+`--shop` This is the cookie market for getting better equipment for your bakery.  
+
 `--craft` This is the alchemy shop of the game. Convert cookies into the rare sugar lumps, or even eat some of your cookies to get a magical sugar rush!
