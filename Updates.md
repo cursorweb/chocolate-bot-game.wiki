@@ -1,9 +1,8 @@
 # Update Log
 This is a simple Update Log keeping track of everything new.  
-The oldest things are on the bottom.
+The oldest things are on the bottom.  
 
-
-
+- Initial Release on Github!!
 - Added Inflation for Mass-Buy
 - Fixed Bugs
 - Added Buy Page (Finishing Shop Commands)
