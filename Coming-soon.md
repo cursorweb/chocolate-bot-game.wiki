@@ -1,0 +1,3 @@
+# Coming soon
+Things that are rumored to be true...
+- Seasonal Reset
