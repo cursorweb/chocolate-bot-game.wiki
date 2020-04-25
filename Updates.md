@@ -2,6 +2,8 @@
 This is a simple Update Log keeping track of everything new.  
 The oldest things are on the bottom.  
 
+- Added Link to Github
+- Added Invite Link To Discord
 - Initial Release on Github!!
 - Added Inflation for Mass-Buy
 - Fixed Bugs
